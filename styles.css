@@ -1,0 +1,79 @@
+:root{
+  --bg1: #0f172a;
+  --bg2: #071133;
+  --card-bg: #ffffff;
+  --accent: #6c63ff;
+  --accent-2: #00d4ff;
+  --muted: #6b7280;
+  --success: #16a34a;
+  --danger: #dc2626;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;}
+body{
+  background: linear-gradient(135deg,var(--bg1),var(--bg2) 60%);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:32px;
+  color:#0f172a;
+}
+
+/* Page container */
+.page{width:100%;max-width:980px;display:flex;align-items:center;justify-content:center;padding:24px;}
+
+/* Card */
+.card{
+  width:100%;
+  max-width:420px;
+  background:linear-gradient(180deg, rgba(255,255,255,0.98), rgba(250,250,250,0.98));
+  border-radius:16px;
+  padding:28px;
+  box-shadow: 0 10px 30px rgba(2,6,23,0.6), inset 0 1px 0 rgba(255,255,255,0.6);
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+.card:hover{ transform: translateY(-4px); box-shadow: 0 18px 40px rgba(2,6,23,0.7); }
+
+/* Brand row */
+.brand{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+.logo{
+  width:56px;height:56px;border-radius:12px;display:flex;align-items:center;justify-content:center;
+  background:linear-gradient(135deg,var(--accent),var(--accent-2));
+  color:white;font-weight:700;font-size:20px;box-shadow:0 6px 20px rgba(108,99,255,0.25);
+}
+.brand-text h1{margin:0;font-size:20px}
+.muted{margin:0;color:var(--muted);font-size:13px}
+
+/* Form fields */
+.field{margin-bottom:14px}
+label{display:block;font-weight:600;font-size:13px;margin-bottom:6px;color:#111827}
+input{
+  width:100%;padding:12px;border-radius:10px;border:1px solid #e6e9ef;background:#fff;outline:none;
+  box-shadow:inset 0 1px 0 rgba(16,24,40,0.02);
+  font-size:14px;
+}
+input:focus{border-color:var(--accent-2); box-shadow:0 6px 18px rgba(0,212,255,0.08)}
+
+/* Button */
+.btn{
+  width:100%;padding:12px;border-radius:10px;border:0;background:linear-gradient(90deg,var(--accent),var(--accent-2));
+  color:#fff;font-weight:700;font-size:15px;cursor:pointer;margin-top:6px;
+  transition: transform .12s ease, box-shadow .12s ease;
+}
+.btn:active{ transform: translateY(1px) }
+.btn:hover{ box-shadow: 0 8px 24px rgba(0,212,255,0.12) }
+
+/* messages */
+.msg{min-height:22px;margin-top:12px;text-align:center;font-size:14px}
+.error{color:var(--danger)}
+.success{color:var(--success);font-weight:600;}
+
+/* footer */
+.card-footer{margin-top:16px;text-align:center;color:var(--muted);font-size:12px}
+
+/* responsive */
+@media (max-width:520px){
+  .card{padding:20px;border-radius:12px}
+  .brand-text h1{font-size:18px}
+}

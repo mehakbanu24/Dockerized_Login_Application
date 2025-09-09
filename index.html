@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>KnightBite — Login</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="page">
+    <section class="card" aria-labelledby="loginTitle">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">KB</div>
+        <div class="brand-text">
+          <h1 id="loginTitle">KnightBite</h1>
+          <p class="muted">Sign in to continue to your dashboard</p>
+        </div>
+      </div>
+
+      <form id="loginForm" novalidate>
+        <div class="field">
+          <label for="username">Username</label>
+          <input id="username" name="username" type="text" autocomplete="username" required />
+        </div>
+
+        <div class="field">
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" autocomplete="current-password" required />
+        </div>
+
+        <button class="btn" type="submit" aria-live="polite">Log in</button>
+
+        <p id="error" class="msg error" role="alert" aria-atomic="true"></p>
+        <p id="welcome" class="msg success" aria-atomic="true"></p>
+      </form>
+
+      <footer class="card-footer">
+        <small>No real authentication is used — this demo does client-side validation only.</small>
+      </footer>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
